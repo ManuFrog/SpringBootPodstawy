@@ -1,0 +1,44 @@
+### Pobranie wszystkich osób
+GET http://127.0.0.1:53878/api/people
+
+### Pobranie pierwszej osoby
+GET http://localhost:53878/api/people/0
+
+### Pobranie nieistniejącej osoby
+GET http://localhost:53878/api/people/99
+
+### Dodanie nowej osoby
+POST http://localhost:53878/api/people
+Content-Type: application/json
+
+{
+  "firstName": "Kasia",
+  "familyName": "Wiśniewska"
+}
+
+### Aktualizacja pierwszej osoby
+PUT http://localhost:53878/api/people/0
+Content-Type: application/json
+
+{
+  "firstName": "Jan",
+  "familyName": "Brzechwa"
+}
+
+### Aktualizacja nieistniejącej osoby
+PUT http://localhost:53878/api/people/99
+Content-Type: application/json
+
+{
+  "firstName": "Ola",
+  "familyName": "Stokrotka"
+}
+
+### Usunięcie pierwszej osoby
+DELETE http://localhost:53878/api/people/0
+
+### Usunięcie nieistniejącej osoby
+DELETE http://localhost:53878/api/people/99
+
+### Sprawdzenie listy osób
+GET http://localhost:53878/api/people

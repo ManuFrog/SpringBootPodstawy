@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pl" xmlns:th="http://www.thymeleaft.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Szczegóły osób</title>
+</head>
+<body>
+    <h1>Szczegóły osób</h1>
+    <p>
+        <strong>Imię:</strong>
+        <span th:text="${person.firstName}"></span>
+    </p>
+
+    <p>
+        <strong>Nazwisko:</strong>
+        <span th:text="${person.familyName}"></span>
+    </p>
+
+    <a th:href="@{/people}">Powrót do listy osób</a>
+
+</body>
+</html>
